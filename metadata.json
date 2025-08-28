@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Weather Finder AI",
+  "description": "An intelligent weather application that finds the city with the best weather in a selected country based on your preferences, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
